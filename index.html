@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Xmile — Audio-reactive visuals</title>
-<meta name="description" content="Audio-reactive visuals and realtime systems. Every piece plays with the track it was generated from.">
+<title>VOS — Vision of Sound</title>
+<meta name="description" content="Visual work by Vospitanik. Audio-reactive visuals and experimental digital work developed for each project and format.">
 <meta name="theme-color" content="#0A0A0A">
-<meta property="og:title" content="Xmile — Audio-reactive visuals">
-<meta property="og:description" content="Generative visuals driven by sound. Hover any piece to hear the track it came from.">
-<meta property="og:image" content="media/hero/hero_poster.jpg">
+<meta property="og:title" content="VOS — Vision of Sound">
+<meta property="og:description" content="Audio-reactive visuals and experimental digital work by Vospitanik.">
+<meta property="og:image" content="https://live.vos-visuals.com/media/hero/hero_poster.jpg">
+<meta property="og:url" content="https://live.vos-visuals.com/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://live.vos-visuals.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%230a0a0a%22/%3E%3Ctext x=%2216%22 y=%2221%22 font-family=%22Arial%22 font-size=%2211%22 font-weight=%22700%22 fill=%22%23e4e4e2%22 text-anchor=%22middle%22%3EVOS%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -16,8 +21,8 @@
 
 <header class="top">
   <div class="g">
-    <span class="wm" data-t="site.wordmark">XMILE</span>
-    <span class="lb" data-t="site.tagline">Audio-reactive visuals</span>
+    <span class="wm" data-t="site.wordmark">VOS</span>
+    <span class="lb" data-t="site.tagline">Vision of Sound</span>
   </div>
   <nav class="lb" id="nav"></nav>
   <div class="g">
@@ -25,6 +30,7 @@
       <span class="eq"><i></i><i></i><i></i><i></i></span>
       <span class="lb hi" id="sndLbl">Sound / off</span>
     </button>
+    <a class="top-cta lb hi" href="#contact">Discuss a project ↗</a>
   </div>
 </header>
 
@@ -35,34 +41,77 @@
   <div class="in">
     <span class="lb" data-t="hero.kicker"></span>
     <h1 class="sans"><span data-t="hero.headline"></span> <em data-t="hero.headlineAccent"></em></h1>
-    <div class="row">
-      <div class="mrow" id="heroCols"></div>
+    <div class="hero-brief">
       <p class="lede" data-t="hero.lede"></p>
+      <div class="hero-actions">
+        <a class="cta primary" href="#work">View selected work <span>↓</span></a>
+        <a class="cta" href="#contact">Discuss a project <span>↗</span></a>
+      </div>
     </div>
     <div class="foot">
       <span class="lb" id="heroHint">Hover a piece — it plays with its own sound</span>
-      <span class="lb">Reel · running muted</span>
       <span class="lb"><span id="workCount">0</span> below ↓</span>
     </div>
   </div>
 </section>
 
-<div class="stats" id="stats"></div>
+<main class="worlds">
+  <section class="world selected-world" id="work">
+    <div class="wall wall-selected" id="wallSelected"></div>
+  </section>
 
-<div class="fb">
-  <div class="chips" id="chips"></div>
-  <span class="lb" id="sortLbl">Sort · recent</span>
-</div>
+  <section class="world matter-world" id="matter">
+    <header class="world-head">
+      <div><span class="lb">02 / Other systems</span><h2 class="sans">Color, signal and material.</h2></div>
+      <p>Realtime and audio-reactive studies outside the monochrome series.</p>
+      <span class="world-count lb">06 works</span>
+    </header>
+    <div class="matter-data lb" aria-hidden="true">
+      <span>MAT / 02.7</span><span>STATE / VARIABLE</span><span>FRAME / RESPONSIVE</span>
+    </div>
+    <div class="wall wall-matter" id="wallMatter"></div>
+  </section>
 
-<main class="wall" id="wall"></main>
-<noscript><p>This archive needs JavaScript to play the work. Write to hello@xmile.studio and I will send the reel directly.</p></noscript>
+  <section class="signal-break" aria-label="Visual direction statement">
+    <span class="lb">Visual direction / VOS</span>
+    <p class="sans">Not one style.<br><em>One visual logic.</em></p>
+    <div class="signal-readout lb"><span>Sound</span><i></i><span>Motion</span><i></i><span>Image</span></div>
+  </section>
+
+  <section class="world frequency-world" id="frequencies">
+    <header class="world-head">
+      <div><span class="lb">03 / AI &amp; hybrid video</span><h2 class="sans">Generated and edited sequences.</h2></div>
+      <p>Kept separate from the realtime and audio-reactive studies.</p>
+      <span class="world-count lb">08 works</span>
+    </header>
+    <div class="wall wall-frequency" id="wallFrequency"></div>
+  </section>
+
+</main>
+
+<noscript><p>This archive needs JavaScript to play the work. Write directly for a private reel.</p></noscript>
+
+<section class="contact section-pad" id="contact">
+  <div class="contact-copy">
+    <span class="lb">Project / Contact</span>
+    <h2 class="sans">Tell me what<br><em>you have in mind.</em></h2>
+    <p>No finished brief is required. Send a link if you have one and describe the task in a few lines. I’ll reply with what I can offer, an estimated timeframe and a private quote.</p>
+    <a class="direct-mail lb hi" id="directMail" href="#">Write directly → <span id="directMailText"></span></a>
+  </div>
+  <form class="brief-form" id="briefForm">
+    <label><span class="lb">How should I reply?</span><input name="contact" required autocomplete="email" placeholder="Email, Telegram or Instagram"></label>
+    <label><span class="lb">Material / reference</span><input name="source" type="url" placeholder="Track, footage, Drive, SoundCloud or reference — optional"></label>
+    <label><span class="lb">Briefly describe the task</span><textarea name="idea" rows="5" required placeholder="What do you need, where will it be used, and when?"></textarea></label>
+    <button class="form-submit" type="submit"><span>Send message</span><span>↗</span></button>
+    <small>This opens your email app with the message already filled in.</small>
+  </form>
+</section>
 
 <footer>
-  <span class="lb">Available for commissions</span>
-  <h2 class="sans" style="margin-top:14px">Let's make it<br>move to sound</h2>
+  <span class="lb">VOS / Vision of Sound</span>
   <div class="frow">
     <a class="lb" id="mailLink" href="#"></a>
-    <span class="lb" data-t="site.socials"></span>
+    <a class="lb" href="https://vos-visuals.com" target="_blank" rel="noopener">AI video work → vos-visuals.com</a>
     <span class="lb" data-t="site.copyright"></span>
   </div>
 </footer>
@@ -79,7 +128,7 @@
       <button class="pbtn" id="plClose">Close · esc</button>
     </div>
   </div>
-  <div class="stage"><video id="plVid" controls playsinline></video></div>
+  <div class="stage"><video id="plVid" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline></video></div>
   <div class="pf">
     <span class="lb" id="plFam"></span>
     <div class="nav">
@@ -98,6 +147,7 @@
   </div>
   <div class="g">
     <button class="pbtn" id="eAdd">+ Add work</button>
+    <button class="pbtn" id="eCovers">Choose covers</button>
     <button class="pbtn" id="eHero">Replace hero video</button>
     <button class="pbtn" id="eFiles">Download everything (.zip)</button>
     <button class="pbtn" id="eExport">Download content.json only</button>
@@ -132,7 +182,7 @@
         <div class="two">
           <div class="fld"><label>Family</label><select id="dfFamily"></select></div>
           <div class="fld"><label>Technique</label><select id="dfTech">
-            <option>Realtime</option><option>Audio-reactive</option><option>AI video</option><option>Composite</option></select></div>
+            <option>Audio-reactive</option><option>Realtime</option><option>Video edit</option><option>AI &amp; hybrid</option><option>Composite</option></select></div>
         </div>
         <div class="two">
           <div class="fld"><label>Engine</label><input type="text" id="dfEngine" placeholder="TouchDesigner"></div>
@@ -158,340 +208,29 @@
   </div>
 </div>
 
-<div class="toast" id="toast"></div>
+<div class="cover-picker" id="coverPicker" aria-hidden="true">
+  <header>
+    <div>
+      <span class="lb">Quick cover picker</span>
+      <h2>Choose every preview in one pass.</h2>
+      <p>Drag a timeline and release on the strongest frame. Only selected cards will change.</p>
+    </div>
+    <div class="cover-actions">
+      <span class="lb" id="coverCount">0 selected</span>
+      <button class="pbtn" id="coverClose" type="button">Close</button>
+      <button class="pbtn pri" id="coverSave" type="button">Save all</button>
+    </div>
+  </header>
+  <main class="cover-grid" id="coverGrid"></main>
+</div>
 
-<script type="application/json" id="bootstrap">
-{
-  "site": {
-    "wordmark": "XMILE",
-    "tagline": "Audio-reactive visuals",
-    "nav": [
-      "Index",
-      "Reel",
-      "Studio",
-      "Contact"
-    ],
-    "email": "hello@xmile.studio",
-    "socials": "Instagram · Vimeo · Soundcloud",
-    "copyright": "© 2026 Xmile"
-  },
-  "hero": {
-    "kicker": "Xmile · audio-reactive visuals · since 2021",
-    "headline": "Visuals generated by the track,",
-    "headlineAccent": "not cut to it.",
-    "lede": "Every piece below plays with its own sound. Hover a tile and you hear the track it was generated from — the waveform drives geometry, displacement and light, and nothing is keyframed by hand.",
-    "columns": [
-      {
-        "label": "Discipline",
-        "value": "Audio-reactive video\nRealtime systems"
-      },
-      {
-        "label": "Engine",
-        "value": "TouchDesigner · GLSL\nComfyUI · Resolve"
-      },
-      {
-        "label": "For",
-        "value": "Clubs · festivals\nLabels · artists"
-      }
-    ],
-    "video": "media/hero/hero.mp4",
-    "videoMobile": "media/hero/hero_mobile.mp4",
-    "poster": "media/hero/hero_poster.jpg",
-    "note": "Backdrop only — this clip is not part of the archive."
-  },
-  "stats": [
-    {
-      "label": "Works",
-      "value": "auto:count"
-    },
-    {
-      "label": "Total runtime",
-      "value": "auto:runtime"
-    },
-    {
-      "label": "Render",
-      "value": "4K / 60"
-    },
-    {
-      "label": "Based in",
-      "value": "Barcelona"
-    },
-    {
-      "label": "Available",
-      "value": "Sep — Dec 2026"
-    }
-  ],
-  "families": [
-    {
-      "id": "organic",
-      "name": "Organic",
-      "note": "Microscopy, growth, fibre, tissue"
-    },
-    {
-      "id": "metal",
-      "name": "Metal",
-      "note": "Chrome, obsidian, liquid, specular"
-    },
-    {
-      "id": "structure",
-      "name": "Structure",
-      "note": "Geometry, grids, tessellation"
-    },
-    {
-      "id": "particle",
-      "name": "Particle",
-      "note": "Dust, swarms, point clouds, dissolve"
-    },
-    {
-      "id": "field",
-      "name": "Field",
-      "note": "Smoke, fluid, volumetric, atmosphere"
-    }
-  ],
-  "works": [
-    {
-      "id": "s01",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    },
-    {
-      "id": "s02",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    },
-    {
-      "id": "s03",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    },
-    {
-      "id": "s04",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    },
-    {
-      "id": "s05",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    },
-    {
-      "id": "s06",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    },
-    {
-      "id": "s07",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    },
-    {
-      "id": "s08",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    },
-    {
-      "id": "s09",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    },
-    {
-      "id": "s10",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    },
-    {
-      "id": "s11",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    },
-    {
-      "id": "s12",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    },
-    {
-      "id": "s13",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    },
-    {
-      "id": "s14",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    },
-    {
-      "id": "s15",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    },
-    {
-      "id": "s16",
-      "title": "Untitled",
-      "family": "",
-      "technique": "",
-      "engine": "",
-      "year": 2026,
-      "src": "",
-      "poster": "",
-      "duration": 0,
-      "previewStart": 0,
-      "fit": "cover",
-      "span": 1,
-      "placeholder": true
-    }
-  ]
-}
-</script>
+<div class="toast" id="toast"></div>
+<button class="sound-prompt" id="soundPrompt" type="button" aria-hidden="true" tabindex="-1">
+  <span class="sound-prompt-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+  <span><small>This work is audio-reactive</small><strong>Enable sound ↗</strong></span>
+</button>
+
+<script type="application/json" id="bootstrap">{"editorRevision": 1, "site": {"wordmark": "VOS", "tagline": "Vision of Sound", "nav": ["Work", "Matter", "AI video", "Contact"], "email": "vsevolod.vospitannik@gmail.com", "socials": "Instagram · Vimeo · Soundcloud", "copyright": "© 2026 VOS / Vospitanik"}, "hero": {"kicker": "VOS · VISION OF SOUND · SELECTED WORK", "headline": "Visual work", "headlineAccent": "by Vospitanik.", "lede": "Audio-reactive visuals and experimental digital work — developed individually for each project and format.", "columns": [{"label": "I create", "value": "Track visuals\nSet visuals · loop series"}, {"label": "For", "value": "Artists · DJs · labels\nStudios · clubs · events"}, {"label": "Delivery", "value": "Format-matched masters\nVertical · wide · custom canvas"}], "video": "media/hero/hero.mp4", "videoMobile": "media/hero/hero_mobile.mp4", "poster": "media/hero/hero_poster.jpg", "note": "Backdrop only — this clip is not part of the archive."}, "stats": [{"label": "Works", "value": "auto:count"}, {"label": "Total runtime", "value": "auto:runtime"}, {"label": "Delivery", "value": "Custom format"}, {"label": "Based in", "value": "Spain / remote"}, {"label": "Status", "value": "Commissions open"}], "families": [{"id": "reactive", "name": "Audio-reactive", "note": "Visuals shaped around a track, set or live sound"}, {"id": "video", "name": "Video edit", "note": "Editing, compositing and visual transformation"}, {"id": "hybrid", "name": "AI & hybrid", "note": "Concept-led AI imagery combined with motion and post-production"}, {"id": "loops", "name": "Loops & screens", "note": "Loop series, visual packs and screen content"}, {"id": "experimental", "name": "Experimental", "note": "Studies and work that crosses formats"}], "works": [{"engine": "", "fit": "cover", "span": 1, "id": "w01", "title": "Filament", "family": "reactive", "technique": "Audio-reactive", "year": 2026, "src": "media/works/w01.mp4", "poster": "media/posters/w01.jpg", "duration": 11, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w02", "title": "Drift", "family": "reactive", "technique": "Audio-reactive", "year": 2026, "src": "media/works/w02.mp4", "poster": "media/posters/w02.jpg", "duration": 9, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w04", "title": "Pierce", "family": "reactive", "technique": "Audio-reactive", "year": 2026, "src": "media/works/w04.mp4", "poster": "media/posters/w04.jpg", "duration": 22, "previewStart": 0}, {"engine": "", "fit": "cover", "span": 1, "id": "w05", "title": "Noise Bloom", "family": "reactive", "technique": "Audio-reactive", "year": 2026, "src": "media/works/w05.mp4", "poster": "media/posters/w05.jpg", "duration": 7, "previewStart": 0.1}, {"engine": "", "fit": "cover", "span": 1, "id": "w06", "title": "Ghost Bloom", "family": "reactive", "technique": "Audio-reactive", "year": 2026, "src": "media/works/w06.mp4", "poster": "media/posters/w06.jpg", "duration": 9, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w07", "title": "Fragments", "family": "reactive", "technique": "Visual study", "year": 2026, "src": "media/works/w07.mp4", "poster": "media/posters/w07.jpg", "duration": 7, "previewStart": 0.1}, {"engine": "", "fit": "cover", "span": 1, "id": "w08", "title": "Particle Body", "family": "reactive", "technique": "Audio-reactive", "year": 2026, "src": "media/works/w08.mp4", "poster": "media/posters/w08.jpg", "duration": 15, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w09", "title": "Current", "family": "reactive", "technique": "Audio-reactive", "year": 2026, "src": "media/works/w09.mp4", "poster": "media/posters/w09.jpg", "duration": 10, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w10", "title": "Impact", "family": "reactive", "technique": "Audio-reactive", "year": 2026, "src": "media/works/w10.mp4", "poster": "media/posters/w10.jpg", "duration": 8, "previewStart": 0.1}, {"engine": "", "fit": "cover", "span": 1, "id": "w15", "title": "Residual Figure", "family": "experimental", "technique": "Visual study", "year": 2026, "src": "media/works/w15.mp4", "poster": "media/posters/w15.jpg", "duration": 14, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w13", "title": "Particle Field", "family": "experimental", "technique": "Audio-reactive", "year": 2026, "src": "media/works/w13.mp4", "poster": "media/posters/w13.jpg", "duration": 15, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w14", "title": "Cold Structure", "family": "experimental", "technique": "Visual study", "year": 2026, "src": "media/works/w14.mp4", "poster": "media/posters/w14.jpg", "duration": 8, "previewStart": 0.1}, {"engine": "", "fit": "cover", "span": 1, "id": "w16", "title": "Signal Skin", "family": "experimental", "technique": "Audio-reactive", "year": 2026, "src": "media/works/w16.mp4", "poster": "media/posters/w16.jpg", "duration": 14, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w21", "title": "Red Matter", "family": "loops", "technique": "Audio-reactive", "year": 2026, "src": "media/works/w21.mp4", "poster": "media/posters/w21.jpg", "duration": 15, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w22", "title": "Blue Matter", "family": "loops", "technique": "Audio-reactive", "year": 2026, "src": "media/works/w22.mp4", "poster": "media/posters/w22.jpg", "duration": 15, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w23", "title": "Obsidian Fluid", "family": "loops", "technique": "Experimental video", "year": 2026, "src": "media/works/w23.mp4", "poster": "media/posters/w23.jpg", "duration": 15, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w03", "title": "Fish Index", "family": "reactive", "technique": "Visual study", "year": 2026, "src": "media/works/w03.mp4", "poster": "media/posters/w03.jpg", "duration": 10, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w11", "title": "Black Shell", "family": "hybrid", "technique": "Experimental video", "year": 2026, "src": "media/works/w11.mp4", "poster": "media/posters/w11.jpg", "duration": 15, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w12", "title": "Silhouette", "family": "hybrid", "technique": "Experimental video", "year": 2026, "src": "media/works/w12.mp4", "poster": "media/posters/w12.jpg", "duration": 10, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w17", "title": "Night Sequence", "family": "video", "technique": "Experimental video", "year": 2026, "src": "media/works/w17.mp4", "poster": "media/posters/w17.jpg", "duration": 13, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w18", "title": "Blue Vessel", "family": "video", "technique": "Experimental video", "year": 2026, "src": "media/works/w18.mp4", "poster": "media/posters/w18.jpg", "duration": 9, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w19", "title": "Iridescence", "family": "video", "technique": "Experimental video", "year": 2026, "src": "media/works/w19.mp4", "poster": "media/posters/w19.jpg", "duration": 15, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w20", "title": "Storm", "family": "video", "technique": "Audio-reactive", "year": 2026, "src": "media/works/w20.mp4", "poster": "media/posters/w20.jpg", "duration": 13, "previewStart": 0.2}, {"engine": "", "fit": "cover", "span": 1, "id": "w24", "title": "Liquid Field", "family": "loops", "technique": "Experimental video", "year": 2026, "src": "media/works/w24.mp4", "poster": "media/posters/w24.jpg", "duration": 15, "previewStart": 0.2}]}</script>
 
 <script src="assets/app.js"></script>
 </body>
