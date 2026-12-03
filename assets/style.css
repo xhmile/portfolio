@@ -475,3 +475,6 @@ body.edit .tedit{display:block}
 .t .cap{opacity:0;transform:translateY(4px);transition:opacity .25s,transform .25s}
 .t:hover .cap,.t.live .cap{opacity:1;transform:none}
 .t.empty .cap{opacity:1;transform:none}
+/* color sections: monochrome at rest, color on hover / play */
+#wallMatter .t img,#wallFrequency .t img{filter:grayscale(1) contrast(1.08)}
+#wallMatter .t:hover img,#wallFrequency .t:hover img,#wallMatter .t.live img,#wallFrequency .t.live img{filter:none}
