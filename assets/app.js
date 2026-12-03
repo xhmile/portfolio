@@ -264,8 +264,7 @@ function render() {
   $('#nav').innerHTML = (DATA.site.nav || []).map(n =>
     `<a href="${navTargets[n] || '#work'}">${esc(n)}</a>`).join('');
   const mail = $('#mailLink');
-  mail.textContent = DATA.site.email || '';
-  mail.href = 'mailto:' + (DATA.site.email || '');
+  if (mail) { mail.textContent = DATA.site.email || ''; mail.href = 'mailto:' + (DATA.site.email || ''); }
   const direct = $('#directMail');
   const directText = $('#directMailText');
   if (direct) direct.href = 'mailto:' + (DATA.site.email || '');
