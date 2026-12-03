@@ -125,7 +125,7 @@
       "technique": "Audio-reactive",
       "year": 2026,
       "src": "media/works/w04.mp4",
-      "poster": "media/posters/w04.jpg",
+      "poster": "media/posters/w04.jpg?v=2",
       "duration": 22,
       "previewStart": 0
     },
@@ -181,7 +181,7 @@
       "technique": "Audio-reactive",
       "year": 2026,
       "src": "media/works/w08.mp4",
-      "poster": "media/posters/w08.jpg",
+      "poster": "media/posters/w08.jpg?v=2",
       "duration": 15,
       "previewStart": 0.2
     },
@@ -195,7 +195,7 @@
       "technique": "Audio-reactive",
       "year": 2026,
       "src": "media/works/w09.mp4",
-      "poster": "media/posters/w09.jpg",
+      "poster": "media/posters/w09.jpg?v=2",
       "duration": 10,
       "previewStart": 0.2
     },
@@ -237,7 +237,7 @@
       "technique": "Audio-reactive",
       "year": 2026,
       "src": "media/works/w13.mp4",
-      "poster": "media/posters/w13.jpg",
+      "poster": "media/posters/w13.jpg?v=2",
       "duration": 15,
       "previewStart": 0.2
     },
@@ -251,7 +251,7 @@
       "technique": "Visual study",
       "year": 2026,
       "src": "media/works/w14.mp4",
-      "poster": "media/posters/w14.jpg",
+      "poster": "media/posters/w14.jpg?v=2",
       "duration": 8,
       "previewStart": 0.1
     },
@@ -279,7 +279,7 @@
       "technique": "Audio-reactive",
       "year": 2026,
       "src": "media/works/w21.mp4",
-      "poster": "media/posters/w21.jpg",
+      "poster": "media/posters/w21.jpg?v=2",
       "duration": 15,
       "previewStart": 0.2
     },
@@ -307,7 +307,7 @@
       "technique": "Experimental video",
       "year": 2026,
       "src": "media/works/w23.mp4",
-      "poster": "media/posters/w23.jpg",
+      "poster": "media/posters/w23.jpg?v=2",
       "duration": 15,
       "previewStart": 0.2
     },
@@ -321,7 +321,7 @@
       "technique": "Visual study",
       "year": 2026,
       "src": "media/works/w03.mp4",
-      "poster": "media/posters/w03.jpg",
+      "poster": "media/posters/w03.jpg?v=2",
       "duration": 10,
       "previewStart": 0.2
     },
@@ -349,7 +349,7 @@
       "technique": "Experimental video",
       "year": 2026,
       "src": "media/works/w12.mp4",
-      "poster": "media/posters/w12.jpg",
+      "poster": "media/posters/w12.jpg?v=2",
       "duration": 10,
       "previewStart": 0.2
     },
@@ -363,7 +363,7 @@
       "technique": "Experimental video",
       "year": 2026,
       "src": "media/works/w17.mp4",
-      "poster": "media/posters/w17.jpg",
+      "poster": "media/posters/w17.jpg?v=2",
       "duration": 13,
       "previewStart": 0.2
     },
@@ -377,7 +377,7 @@
       "technique": "Experimental video",
       "year": 2026,
       "src": "media/works/w18.mp4",
-      "poster": "media/posters/w18.jpg",
+      "poster": "media/posters/w18.jpg?v=2",
       "duration": 9,
       "previewStart": 0.2
     },
@@ -391,7 +391,7 @@
       "technique": "Experimental video",
       "year": 2026,
       "src": "media/works/w19.mp4",
-      "poster": "media/posters/w19.jpg",
+      "poster": "media/posters/w19.jpg?v=2",
       "duration": 15,
       "previewStart": 0.2
     },
@@ -405,7 +405,7 @@
       "technique": "Audio-reactive",
       "year": 2026,
       "src": "media/works/w20.mp4",
-      "poster": "media/posters/w20.jpg",
+      "poster": "media/posters/w20.jpg?v=2",
       "duration": 13,
       "previewStart": 0.2
     },
@@ -419,7 +419,7 @@
       "technique": "Experimental video",
       "year": 2026,
       "src": "media/works/w24.mp4",
-      "poster": "media/posters/w24.jpg",
+      "poster": "media/posters/w24.jpg?v=2",
       "duration": 15,
       "previewStart": 0.2
     }
