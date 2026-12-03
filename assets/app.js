@@ -329,17 +329,18 @@ function renderWall() {
     const study = !playable && !!w.poster;
     const empty = !playable && !w.poster;
     const sub = playable
-      ? `${mmss(w.duration)} · ${String(w.technique || '').toLowerCase()}`
+      ? String(w.technique || '').toLowerCase()
       : 'layout preview · replace with video';
+    const fp = w.focus != null ? ` style="object-position:50% ${+w.focus}%"` : '';
     return `<article class="t ${w.fit === 'contain' ? 'contain' : 'cover'} ${study ? 'study' : ''} ${empty ? 'empty' : ''}"
         data-i="${i}" data-id="${esc(w.id)}" ${EDIT ? 'draggable="true"' : ''}>
-      <div class="media">${w.poster ? `<img src="${esc(url(w.poster))}" alt="${esc(w.title)}"
+      <div class="media">${w.poster ? `<img src="${esc(url(w.poster))}" alt="${esc(w.title)}"${fp}
         loading="eager" fetchpriority="${i < 10 ? 'high' : 'auto'}" decoding="async" onerror="this.style.visibility='hidden'">` : ''}</div>
       <span class="n">${pad2(i + 1)}</span>
       ${w.family ? `<span class="fam">${esc(famName(w.family))}</span>` : ''}
       <div class="wv">${Array.from({ length: 16 }, () => '<i></i>').join('')}</div>
       <div class="pl"></div>
-      <div class="cap"><b>${esc(w.title || 'Untitled')}</b><span>${esc(sub)}</span></div>
+      <div class="cap"><b>${esc(w.title || 'Untitled')}</b>${sub ? `<span>${esc(sub)}</span>` : ''}</div>
       ${EDIT ? `<div class="tedit"><div class="btns">${!playable
         ? '<button class="plus" data-act="upload" title="Upload a video">+</button>'
         : '<button class="b" data-act="edit">Edit</button><button class="b" data-act="upload">Replace file</button>'}
@@ -462,6 +463,7 @@ function playTile(tile, w) {
   v.disablePictureInPicture = true;
   v.muted = !soundOn;
   v.volume = soundOn ? CONFIG.HOVER_VOLUME : 0;
+  if (w.focus != null) v.style.objectPosition = `50% ${+w.focus}%`;
   tile.querySelector('.media').appendChild(v);
   const session = { tile, video: v };
   active = session;

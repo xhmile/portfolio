@@ -1,5 +1,5 @@
 {
-  "editorRevision": 2,
+  "editorRevision": 3,
   "site": {
     "wordmark": "VOS",
     "tagline": "Vision of Sound",
@@ -94,7 +94,7 @@
       "id": "w01",
       "title": "Filament",
       "family": "reactive",
-      "technique": "threads of light",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w01.mp4",
       "poster": "media/posters/w01.jpg",
@@ -108,7 +108,7 @@
       "id": "w02",
       "title": "Drift",
       "family": "reactive",
-      "technique": "slow particle drift",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w02.mp4",
       "poster": "media/posters/w02.jpg",
@@ -122,7 +122,7 @@
       "id": "w04",
       "title": "Pierce",
       "family": "reactive",
-      "technique": "bursts on transients",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w04.mp4",
       "poster": "media/posters/w04.jpg?v=2",
@@ -136,7 +136,7 @@
       "id": "w05",
       "title": "Noise Bloom",
       "family": "reactive",
-      "technique": "noise field opening",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w05.mp4",
       "poster": "media/posters/w05.jpg",
@@ -150,7 +150,7 @@
       "id": "w06",
       "title": "Ghost Bloom",
       "family": "reactive",
-      "technique": "translucent bloom",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w06.mp4",
       "poster": "media/posters/w06.jpg",
@@ -164,7 +164,7 @@
       "id": "w07",
       "title": "Fragments",
       "family": "reactive",
-      "technique": "shattered form study",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w07.mp4",
       "poster": "media/posters/w07.jpg",
@@ -178,7 +178,7 @@
       "id": "w08",
       "title": "Particle Body",
       "family": "reactive",
-      "technique": "point-cloud body",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w08.mp4",
       "poster": "media/posters/w08.jpg?v=2",
@@ -192,7 +192,7 @@
       "id": "w09",
       "title": "Current",
       "family": "reactive",
-      "technique": "rings, vortex, smoke",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w09.mp4",
       "poster": "media/posters/w09.jpg?v=2",
@@ -206,7 +206,7 @@
       "id": "w10",
       "title": "Impact",
       "family": "reactive",
-      "technique": "shockwave on the hit",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w10.mp4",
       "poster": "media/posters/w10.jpg",
@@ -220,7 +220,7 @@
       "id": "w15",
       "title": "Residual Figure",
       "family": "experimental",
-      "technique": "figure afterimage",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w15.mp4",
       "poster": "media/posters/w15.jpg",
@@ -234,12 +234,13 @@
       "id": "w13",
       "title": "Particle Field",
       "family": "experimental",
-      "technique": "color point field",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w13.mp4",
-      "poster": "media/posters/w13.jpg?v=2",
+      "poster": "media/posters/w13.jpg?v=3",
       "duration": 15,
-      "previewStart": 0.2
+      "previewStart": 0.2,
+      "focus": 60
     },
     {
       "engine": "",
@@ -248,12 +249,13 @@
       "id": "w14",
       "title": "Cold Structure",
       "family": "experimental",
-      "technique": "scanned shards",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w14.mp4",
-      "poster": "media/posters/w14.jpg?v=2",
+      "poster": "media/posters/w14.jpg?v=3",
       "duration": 8,
-      "previewStart": 0.1
+      "previewStart": 0.1,
+      "focus": 0
     },
     {
       "engine": "",
@@ -262,7 +264,7 @@
       "id": "w16",
       "title": "Signal Skin",
       "family": "experimental",
-      "technique": "signal on a surface",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w16.mp4",
       "poster": "media/posters/w16.jpg",
@@ -276,12 +278,13 @@
       "id": "w21",
       "title": "Red Matter",
       "family": "loops",
-      "technique": "red mesh loop",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w21.mp4",
-      "poster": "media/posters/w21.jpg?v=2",
+      "poster": "media/posters/w21.jpg?v=3",
       "duration": 15,
-      "previewStart": 0.2
+      "previewStart": 0.2,
+      "focus": 80
     },
     {
       "engine": "",
@@ -290,7 +293,7 @@
       "id": "w22",
       "title": "Blue Matter",
       "family": "loops",
-      "technique": "blue mesh loop",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w22.mp4",
       "poster": "media/posters/w22.jpg",
@@ -304,12 +307,13 @@
       "id": "w23",
       "title": "Obsidian Fluid",
       "family": "loops",
-      "technique": "acid fluid loop",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w23.mp4",
-      "poster": "media/posters/w23.jpg?v=2",
+      "poster": "media/posters/w23.jpg?v=3",
       "duration": 15,
-      "previewStart": 0.2
+      "previewStart": 0.2,
+      "focus": 41
     },
     {
       "engine": "",
@@ -318,12 +322,13 @@
       "id": "w03",
       "title": "Fish Index",
       "family": "reactive",
-      "technique": "tracked shoal, HUD layer",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w03.mp4",
-      "poster": "media/posters/w03.jpg?v=2",
+      "poster": "media/posters/w03.jpg?v=3",
       "duration": 10,
-      "previewStart": 0.2
+      "previewStart": 0.2,
+      "focus": 46
     },
     {
       "engine": "",
@@ -332,12 +337,13 @@
       "id": "w11",
       "title": "Black Shell",
       "family": "hybrid",
-      "technique": "chrome shell",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w11.mp4",
-      "poster": "media/posters/w11.jpg",
+      "poster": "media/posters/w11.jpg?v=3",
       "duration": 15,
-      "previewStart": 0.2
+      "previewStart": 0.2,
+      "focus": 14
     },
     {
       "engine": "",
@@ -346,12 +352,13 @@
       "id": "w12",
       "title": "Silhouette",
       "family": "hybrid",
-      "technique": "silhouette, tracking boxes",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w12.mp4",
-      "poster": "media/posters/w12.jpg?v=2",
+      "poster": "media/posters/w12.jpg?v=3",
       "duration": 10,
-      "previewStart": 0.2
+      "previewStart": 0.2,
+      "focus": 81
     },
     {
       "engine": "",
@@ -360,12 +367,13 @@
       "id": "w17",
       "title": "Night Sequence",
       "family": "video",
-      "technique": "short film fragment",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w17.mp4",
-      "poster": "media/posters/w17.jpg?v=2",
+      "poster": "media/posters/w17.jpg?v=3",
       "duration": 13,
-      "previewStart": 0.2
+      "previewStart": 0.2,
+      "focus": 4
     },
     {
       "engine": "",
@@ -374,12 +382,13 @@
       "id": "w18",
       "title": "Blue Vessel",
       "family": "video",
-      "technique": "UV portrait sequence",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w18.mp4",
-      "poster": "media/posters/w18.jpg?v=2",
+      "poster": "media/posters/w18.jpg?v=3",
       "duration": 9,
-      "previewStart": 0.2
+      "previewStart": 0.2,
+      "focus": 41
     },
     {
       "engine": "",
@@ -388,12 +397,13 @@
       "id": "w19",
       "title": "Iridescence",
       "family": "video",
-      "technique": "macro reptile, oil-slick",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w19.mp4",
-      "poster": "media/posters/w19.jpg?v=2",
+      "poster": "media/posters/w19.jpg?v=3",
       "duration": 15,
-      "previewStart": 0.2
+      "previewStart": 0.2,
+      "focus": 34
     },
     {
       "engine": "",
@@ -405,9 +415,10 @@
       "technique": "lightning hits on the kick",
       "year": 2026,
       "src": "media/works/w20.mp4",
-      "poster": "media/posters/w20.jpg?v=2",
+      "poster": "media/posters/w20.jpg?v=3",
       "duration": 13,
-      "previewStart": 0.2
+      "previewStart": 0.2,
+      "focus": 28
     },
     {
       "engine": "",
@@ -416,12 +427,13 @@
       "id": "w24",
       "title": "Liquid Field",
       "family": "loops",
-      "technique": "liquid chrome, wide",
+      "technique": "",
       "year": 2026,
       "src": "media/works/w24.mp4",
-      "poster": "media/posters/w24.jpg?v=2",
+      "poster": "media/posters/w24.jpg?v=3",
       "duration": 15,
-      "previewStart": 0.2
+      "previewStart": 0.2,
+      "focus": 50
     }
   ]
 }

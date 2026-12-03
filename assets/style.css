@@ -470,3 +470,8 @@ body.edit .tedit{display:block}
   .format-shot:nth-child(2),.format-shot:nth-child(8){grid-column:span 2!important;aspect-ratio:16/9}
   .contact{min-height:0}
 }
+
+/* captions: hidden until hover / play */
+.t .cap{opacity:0;transform:translateY(4px);transition:opacity .25s,transform .25s}
+.t:hover .cap,.t.live .cap{opacity:1;transform:none}
+.t.empty .cap{opacity:1;transform:none}
